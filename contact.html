@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>
+      Contact | Sarvajanik Vachanalaya
+    </title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body>
+    <a class="skip" href="#main">
+      Skip to content
+    </a>
+    <header>
+      <div class="wrap nav">
+        <a class="brand" href="index.html">
+          <img src="assets/images/logo.png" alt="Sarvajanik Vachanalaya logo">
+          <span>
+            Sarvajanik
+            <br>
+            <b>
+              Vachanalaya
+            </b>
+          </span>
+        </a>
+        <nav aria-label="Primary">
+          <a href="index.html">
+            Home
+          </a>
+          <a href="about.html">
+            About
+          </a>
+          <a href="catalogue.html">
+            Catalogue
+          </a>
+          <a href="events.html">
+            Events
+          </a>
+          <a href="membership.html">
+            Membership
+          </a>
+          <a href="contact.html">
+            Contact
+          </a>
+        </nav>
+        <div class="actions">
+          <select id="lang" aria-label="Language">
+            <option value="en">
+              English
+            </option>
+            <option value="hi">
+              हिन्दी
+            </option>
+            <option value="mr">
+              मराठी
+            </option>
+          </select>
+          <button class="ghost" id="login">
+            Login
+          </button>
+          <button class="hamb" id="menu">
+            ☰
+          </button>
+        </div>
+      </div>
+      <div id="mobile" class="mobile wrap" hidden>
+        <a href="index.html">
+          Home
+        </a>
+        <a href="about.html">
+          About
+        </a>
+        <a href="catalogue.html">
+          Catalogue
+        </a>
+        <a href="events.html">
+          Events
+        </a>
+        <a href="membership.html">
+          Membership
+        </a>
+        <a href="contact.html">
+          Contact
+        </a>
+      </div>
+    </header>
+    <main id="main">
+      <section class="pagehero wrap">
+        <p class="eyebrow">
+          Come by, call, or write
+        </p>
+        <h1>
+          Let's make the library easier to find.
+        </h1>
+        <p>
+          For a live deployment, the form can connect to a mailbox or backend. In this prototype it validates and opens an email draft.
+        </p>
+      </section>
+      <section class="wrap section contactgrid">
+        <div class="contactcard">
+          <p class="eyebrow">
+            Rambaug branch
+          </p>
+          <h2>
+            Visit
+          </h2>
+          <p>
+            Chhatrapati Shivaji Maharaj Chowk,
+            <br>
+            Kalyan (West), Dist. Thane,
+            <br>
+            Maharashtra
+          </p>
+          <a class="big" href="tel:9819866347">
+            9819866347
+          </a>
+          <a class="big" href="mailto:savak.kalyan@gmail.com">
+            savak.kalyan@gmail.com
+          </a>
+          <a class="btn primary" target="_blank" href="https://www.google.com/maps/search/?api=1&query=Chhatrapati+Shivaji+Maharaj+Chowk+Kalyan+West">
+            Find on Maps ↗
+          </a>
+        </div>
+        <div class="formcard">
+          <p class="eyebrow">
+            Contact form
+          </p>
+          <h2>
+            Send a question
+          </h2>
+          <form id="contactForm">
+            <label>
+              Your name
+              <input name="name" required minlength="2">
+            </label>
+            <label>
+              Your email
+              <input name="email" type="email" required>
+            </label>
+            <label>
+              Your message
+              <textarea name="message" rows="6" required minlength="10">
+              </textarea>
+            </label>
+            <button class="btn primary">
+              Open email draft
+            </button>
+            <p class="tiny" id="formstatus" role="status">
+            </p>
+          </form>
+        </div>
+      </section>
+      <section class="wrap section soft">
+        <p class="eyebrow">Common questions</p>
+        <h2>Frequently asked.</h2>
+        <div class="faq">
+          <details open>
+            <summary>What are the library's opening hours?</summary>
+            <p>The library is open from 8:00 AM to 8:00 PM every day except Thursday.</p>
+          </details>
+          <details>
+            <summary>How can I become a member?</summary>
+            <p>Choose a membership plan on the Membership page, complete your registration details, and follow the instructions to begin your membership.</p>
+          </details>
+          <details>
+            <summary>Can I search the catalogue before visiting?</summary>
+            <p>Yes. Use the Catalogue page to search by title, author, language, and availability before you come to the library.</p>
+          </details>
+          <details>
+            <summary>Are study rooms available for students?</summary>
+            <p>Yes. The Rambaug branch has dedicated study rooms for students preparing for medical, engineering, management, and government examinations.</p>
+          </details>
+          <details>
+            <summary>How can I find out about library events?</summary>
+            <p>Upcoming programmes and past events are listed on the Events page, where you can browse them by upcoming or past events.</p>
+          </details>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="wrap footer">
+        <div>
+          <div class="brand light">
+            <img src="assets/images/logo.png" alt="">
+            <span>
+              Sarvajanik
+              <br>
+              <b>
+                Vachanalaya
+              </b>
+            </span>
+          </div>
+        </div>
+        <div>
+          <h4>
+            Explore
+          </h4>
+          <a href="index.html">
+            Home
+          </a>
+          <a href="about.html">
+            About
+          </a>
+          <a href="catalogue.html">
+            Catalogue
+          </a>
+        </div>
+        <div>
+          <h4>
+            Visit
+          </h4>
+          <p>
+            Chhatrapati Shivaji Maharaj Chowk,
+            <br>
+            Kalyan (West), Dist. Thane,
+            <br>
+            Maharashtra
+          </p>
+        </div>
+        <div>
+          <h4>
+            Contact
+          </h4>
+          <a href="tel:9819866347">
+            9819866347
+          </a>
+          <a href="mailto:savak.kalyan@gmail.com">
+            savak.kalyan@gmail.com
+          </a>
+        </div>
+      </div>
+      <div class="wrap foot-bottom">
+        <span>
+          © 2026 prototype
+        </span>
+        <span>
+        </span>
+      </div>
+    </footer>
+    <div id="modal" class="modal" aria-hidden="true">
+      <div class="backdrop" data-close>
+      </div>
+      <div class="panel">
+        <button class="close" data-close>
+          ×
+        </button>
+        <p class="eyebrow">
+          Member access
+        </p>
+        <h2 id="mtitle">
+          Welcome back.
+        </h2>
+        <div class="tabs">
+          <button data-tab="login" class="active">
+            Login
+          </button>
+          <button data-tab="signup">
+            Sign up
+          </button>
+        </div>
+        <form id="authForm">
+          <label>
+            Email
+            <input name="email" type="email" required>
+          </label>
+          <label id="nameWrap" hidden>
+            Name
+            <input name="name">
+          </label>
+          <label>
+            Password
+            <input name="password" type="password" required minlength="6">
+          </label>
+          <button class="btn primary">
+            Login
+          </button>
+        </form>
+        <p class="tiny" id="status">
+          Prototype only: details stay in this browser.
+        </p>
+      </div>
+    </div>
+    <script src="js/script.js">
+    </script>
+  </body>
+</html>
